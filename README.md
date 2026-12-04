@@ -1,6 +1,8 @@
 Regional AA Website
 ===================
 
+**Project Archived:** It turns out that most AA organizations are not concerned with hosting costs, meaning this project filled a niche need. Active development is not required to continue supporting these few users, and so the project is being archived--for lack of interest. If anyone wants to change that, feel free to prod. The domain can be handed to any responsible party.
+
 The [hugo-website](https://github.com/recoverysource/hugo-website) repository
 provides a basic starting point for building AA-focused websites using Hugo
 (a static website generator) and [aamod](https://github.com/recoverysource/aamod)
